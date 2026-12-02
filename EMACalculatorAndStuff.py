@@ -14,7 +14,7 @@ def reset_my_index(df):
 	res = df[::-1].reset_index(drop=True)
 	return(res)	
 
-with open("NotFucked.csv", "r") as CSVDataFile:
+with open("price_data.csv", "r") as CSVDataFile:
 	DataFile = pd.read_csv(CSVDataFile)
 	ComputeData = DataFile[["Date","Price","Chg"]]
 	# ComputeData.reindex(index=ComputeData.index[::-1])
